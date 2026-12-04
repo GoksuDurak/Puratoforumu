@@ -1,0 +1,11 @@
+Market Layer 0
+Door Layer 0
+Player Layer 5
+Chest Layer 10
+Money Layer 10
+EnemyhealthBar Layer 10
+StaminaPotion Layer 10
+HealthPotion Layer 10
+DoorKey Layer 10
+Background Image Layer -100
+Background Bottom Layer -100

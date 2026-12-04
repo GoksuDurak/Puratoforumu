@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ed398e1a9d45b1428e424b61ba71019, type: 3}
+  m_Name: StaminaPotion
+  m_EditorClassIdentifier: Assembly-CSharp::ItemScriptableObject
+  itemID: StaminaPotion
+  itemName: StaminaPotion
+  icon: {fileID: 21300000, guid: 855ef45b7e8ad934e9ddea59c918b8c6, type: 2}
+  maxStackSize: 10
+  itemPrefab: {fileID: 9216383891260881069, guid: 852541357e6834645a159238890d3d16, type: 3}
+  handItemPrefab: {fileID: 6051240959735709214, guid: f7fda66cf7174774eb91535e465fea81, type: 3}
+  description: This potion increase players stamina
+  money: 450

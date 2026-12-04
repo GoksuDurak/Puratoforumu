@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ed398e1a9d45b1428e424b61ba71019, type: 3}
+  m_Name: BlueKey
+  m_EditorClassIdentifier: Assembly-CSharp::ItemScriptableObject
+  itemID: BlueKey
+  itemName: BlueKey
+  icon: {fileID: 21300000, guid: b8a92312cc538604e866786c08dece84, type: 2}
+  maxStackSize: 1
+  itemPrefab: {fileID: 3521095428653623552, guid: d80b0f4490196df449cca4746e385686, type: 3}
+  handItemPrefab: {fileID: 8809504673784378544, guid: f260a3ea490e1d8408dd9db0a64e7798, type: 3}
+  description: Open locked chest, you need to be lucky to find correct one
+  money: 0
